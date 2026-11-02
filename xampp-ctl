@@ -1,0 +1,10 @@
+#!/bin/sh
+# Acciones de XAMPP permitidas sin contraseña vía pkexec (ver org.apachefriends.xampp.policy).
+# Solo esta lista: pkexec corre esto como root, así que no se aceptan argumentos libres.
+case "$1" in
+  startapache|stopapache|startmysql|stopmysql|startftp|stopftp) exec /opt/lampp/lampp "$1" ;;
+  enableapache|enablemysql|enableftp) exec systemctl enable "xampp@${1#enable}.service" ;;
+  disableapache|disablemysql|disableftp) exec systemctl disable "xampp@${1#disable}.service" ;;
+  mysqllog) exec tail -n 300 /opt/lampp/var/mysql/*.err ;;
+  *) echo "uso: $0 {start|stop|enable|disable}{apache|mysql|ftp} | mysqllog" >&2; exit 2 ;;
+esac

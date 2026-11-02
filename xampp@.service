@@ -1,0 +1,12 @@
+[Unit]
+Description=XAMPP %i
+After=network.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/opt/lampp/lampp start%i
+ExecStop=/opt/lampp/lampp stop%i
+
+[Install]
+WantedBy=multi-user.target

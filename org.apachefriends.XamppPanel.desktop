@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=XAMPP Control Panel
+Comment=Iniciar y detener Apache, MySQL y ProFTPD
+Exec=XAMPP_PANEL_PATH
+Icon=xampp
+Terminal=false
+Categories=Development;
