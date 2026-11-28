@@ -1,15 +1,23 @@
 # xampp-panel
 
-Panel de control para XAMPP en Linux (GTK 4 + libadwaita, Python): inicia/detiene Apache, MySQL y ProFTPD, activa el inicio automatico y muestra el log de MySQL.
+[Español](README.es.md)
 
-Requisitos: XAMPP en `/opt/lampp`, Python 3 con PyGObject, GTK 4 y libadwaita, polkit y systemd.
+A control panel for XAMPP on Linux (GTK 4 + libadwaita, Python): start and stop Apache, MySQL and ProFTPD, enable start at boot and read the MySQL log. The interface is in Spanish.
 
-Instalar: `git clone https://github.com/thunderfruit/xampp-panel.git && cd xampp-panel && ./install.sh`
+**Status:** personal tool, tested on a single machine. Not affiliated with Apache Friends or the XAMPP project.
 
-**Estado:** herramienta personal, probada en un solo equipo. `install.sh` pide permisos de administrador (pkexec) para instalar el servicio y la política de polkit.
+## Requirements
 
-No está afiliada a Apache Friends ni al proyecto XAMPP.
+XAMPP in `/opt/lampp`, Python 3 with PyGObject, GTK 4 and libadwaita, polkit and systemd.
 
-## Licencia
+## Install
+
+```bash
+git clone https://github.com/thunderfruit/xampp-panel.git && cd xampp-panel && ./install.sh
+```
+
+`install.sh` asks for administrator rights (pkexec) to install the service and the polkit policy.
+
+## License
 
 [MIT](LICENSE).
